@@ -64,8 +64,3 @@ Open to **Data Engineer** opportunities.
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kuprienkovladislava@gmail.com)
 
 ---
-
-### 📊 GitHub stats
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=cewson&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cewson&layout=compact&theme=default&hide_border=true" alt="Top languages" />
