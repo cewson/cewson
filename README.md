@@ -2,7 +2,7 @@
 
 **Data Engineer** · she/her · Minsk
 
-I build end-to-end **ETL pipelines** — from raw events to analytics dashboards.
+I build end-to-end **ETL pipelines** - from raw events to analytics dashboards.
 Focused on **data quality**, **orchestration**, and **warehouse design**.
 
 Open to **Data Engineer** opportunities.
@@ -31,7 +31,7 @@ Open to **Data Engineer** opportunities.
 
 ### 🔭 Featured project
 
-**[Online Cinema ETL](https://github.com/cewson/Online-cinema-ETL-project)** — end-to-end analytics platform for a streaming service
+**[Online Cinema ETL](https://github.com/cewson/Online-cinema-ETL-project)** - end-to-end analytics platform for a streaming service
 
 `Generator → MinIO → PostgreSQL (RAW/DDS) → ClickHouse → Metabase`
 
